@@ -1,0 +1,31 @@
+/* Подключаем шрифт Share Tech */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech&display=swap');
+
+body {
+  font-family: 'Share Tech', sans-serif;
+  font-size: 16px;
+  color: black;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+p {
+  font-size: 16px;
+}
+body{
+ color:blue;
+  
+}
+html{
+background-color:yellow;
+}
